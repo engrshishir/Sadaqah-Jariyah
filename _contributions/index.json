@@ -64,10 +64,10 @@
     "fileName": "DLD pdf.pdf",
     "contributorName": "Shishir Roxnor",
     "contributorEmail": "roxnorshishir@gmail.com",
-    "status": "pending",
+    "status": "approved",
     "adminComment": "",
     "createdAt": "2026-12-16T16:24:50.715Z",
-    "reviewedAt": null,
-    "reviewedBy": null
+    "reviewedAt": "2026-12-16T16:27:06.123Z",
+    "reviewedBy": "shishir.cse.pstu@gmail.com"
   }
 ]
