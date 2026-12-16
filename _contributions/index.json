@@ -31,5 +31,24 @@
     "createdAt": "2026-12-16T15:44:15.751Z",
     "reviewedAt": "2026-12-16T16:10:36.777Z",
     "reviewedBy": "shishir.cse.pstu@gmail.com"
+  },
+  {
+    "id": "c_1797438233691_hvanc",
+    "title": "Bismillah",
+    "description": "",
+    "bannerUrl": "",
+    "contributionType": "update",
+    "changeKind": "correction",
+    "targetExistingPath": "Islam/Azan-Dua-Iqamah.html",
+    "targetPath": "Islam/Azan-Dua-Iqamah.html",
+    "stagingPath": "_contributions/pending/c_1797438233691_hvanc/Azan-Dua-Iqamah.html",
+    "fileName": "Azan-Dua-Iqamah.html",
+    "contributorName": "Shishir Roxnor",
+    "contributorEmail": "roxnorshishir@gmail.com",
+    "status": "pending",
+    "adminComment": "",
+    "createdAt": "2026-12-16T16:23:57.048Z",
+    "reviewedAt": null,
+    "reviewedBy": null
   }
 ]
